@@ -2,11 +2,11 @@
 
 Играй и смотри любимого стримера. Расширение добавляет игровую полоску под плеером Twitch и Kick на компьютере.
 
-**[Скачать расширение 0.116.0 для браузера (ZIP, 285 МБ)](https://github.com/KonstantinEgorenko/RIFTBOUND-Releases/releases/download/v0.116.0/riftbound-0.116.0-extension.zip)** · [Попробовать в отдельной вкладке](https://riftbound-lab.loveispoison.chatgpt.site/?v=91)
+**[Скачать расширение 0.116.1 для браузера (ZIP, 285 МБ)](https://github.com/KonstantinEgorenko/RIFTBOUND-Releases/releases/download/v0.116.1/riftbound-0.116.1-extension.zip)** · [Попробовать в отдельной вкладке](https://riftbound-lab.loveispoison.chatgpt.site/?v=92)
 
 ## Установка на компьютере
 
-1. Скачай файл **riftbound-0.116.0-extension.zip**. Встроенные архивы GitHub «Source code» не содержат игру.
+1. Скачай файл **riftbound-0.116.1-extension.zip**. Встроенные архивы GitHub «Source code» не содержат игру.
 2. Распакуй ZIP в постоянную папку, например Documents/RIFTBOUND. Не удаляй её после установки.
 3. Открой новую вкладку. Вставь в адресную строку `chrome://extensions` для Chrome или `browser://extensions` для Яндекс Браузера.
 4. Включи «Режим разработчика» и нажми «Загрузить распакованное расширение». Выбери папку, в которой лежит `manifest.json`.
@@ -14,4 +14,5 @@
 
 Сохранения сайта и расширения раздельные. При ручной установке обновления нужно скачивать самостоятельно. Перед обновлением сделай резервную копию прогресса через настройки игры.
 
-SHA-256 файла ZIP — `3e6ebf70df68aae168e10c96c6fcd20c5f7559c4952466fd08db184e76a5c951`.
+SHA-256 файла ZIP — `d90454a64df2066a49d56cae2a0904311178097c5e9d1dacd5ed6e2d9fcbb54d`.
+
